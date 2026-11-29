@@ -319,5 +319,6 @@
 | [0596-classes-with-at-least-5-students](https://github.com/charanpagadala07/leetcode-practice/tree/main/0596-classes-with-at-least-5-students/) | Easy |
 | [0607-sales-person](https://github.com/charanpagadala07/leetcode-practice/tree/main/0607-sales-person/) | Easy |
 | [0619-biggest-single-number](https://github.com/charanpagadala07/leetcode-practice/tree/main/0619-biggest-single-number/) | Easy |
+| [0620-not-boring-movies](https://github.com/charanpagadala07/leetcode-practice/tree/main/0620-not-boring-movies/) | Easy |
 | [0627-swap-sex-of-employees](https://github.com/charanpagadala07/leetcode-practice/tree/main/0627-swap-sex-of-employees/) | Easy |
 <!---LeetCode Topics End-->
