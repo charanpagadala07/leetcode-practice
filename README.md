@@ -147,6 +147,7 @@
 | [0189-rotate-array](https://github.com/charanpagadala07/leetcode-practice/tree/main/0189-rotate-array/) | Medium |
 | [0202-happy-number](https://github.com/charanpagadala07/leetcode-practice/tree/main/0202-happy-number/) | Easy |
 | [0509-fibonacci-number](https://github.com/charanpagadala07/leetcode-practice/tree/main/0509-fibonacci-number/) | Easy |
+| [1201-ugly-number-iii](https://github.com/charanpagadala07/leetcode-practice/tree/main/1201-ugly-number-iii/) | Medium |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/charanpagadala07/leetcode-practice/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [2409-count-days-spent-together](https://github.com/charanpagadala07/leetcode-practice/tree/main/2409-count-days-spent-together/) | Easy |
 ## Floyd's Cycle Finding Algorithm
@@ -194,6 +195,7 @@
 | ------- | ------- |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/charanpagadala07/leetcode-practice/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/charanpagadala07/leetcode-practice/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
+| [1201-ugly-number-iii](https://github.com/charanpagadala07/leetcode-practice/tree/main/1201-ugly-number-iii/) | Medium |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/charanpagadala07/leetcode-practice/tree/main/3633-earliest-finish-time-for-land-and-water-rides-i/) | Easy |
 ## Depth-First Search
 | Problem Name | Difficulty |
@@ -292,6 +294,7 @@
 ## Combinatorics
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/charanpagadala07/leetcode-practice/tree/main/1201-ugly-number-iii/) | Medium |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/charanpagadala07/leetcode-practice/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
@@ -322,4 +325,24 @@
 | [0620-not-boring-movies](https://github.com/charanpagadala07/leetcode-practice/tree/main/0620-not-boring-movies/) | Easy |
 | [0627-swap-sex-of-employees](https://github.com/charanpagadala07/leetcode-practice/tree/main/0627-swap-sex-of-employees/) | Easy |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/charanpagadala07/leetcode-practice/tree/main/2356-number-of-unique-subjects-taught-by-each-teacher/) | Easy |
+## Number Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/charanpagadala07/leetcode-practice/tree/main/1201-ugly-number-iii/) | Medium |
+## Least Common Multiple
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/charanpagadala07/leetcode-practice/tree/main/1201-ugly-number-iii/) | Medium |
+## Euclidean Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/charanpagadala07/leetcode-practice/tree/main/1201-ugly-number-iii/) | Medium |
+## Greatest Common Divisor
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/charanpagadala07/leetcode-practice/tree/main/1201-ugly-number-iii/) | Medium |
+## Inclusion-Exclusion Principle
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1201-ugly-number-iii](https://github.com/charanpagadala07/leetcode-practice/tree/main/1201-ugly-number-iii/) | Medium |
 <!---LeetCode Topics End-->
