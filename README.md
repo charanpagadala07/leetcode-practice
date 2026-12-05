@@ -72,6 +72,7 @@
 | [1768-merge-strings-alternately](https://github.com/charanpagadala07/leetcode-practice/tree/main/1768-merge-strings-alternately/) | Easy |
 | [2014-longest-subsequence-repeated-k-times](https://github.com/charanpagadala07/leetcode-practice/tree/main/2014-longest-subsequence-repeated-k-times/) | Hard |
 | [2409-count-days-spent-together](https://github.com/charanpagadala07/leetcode-practice/tree/main/2409-count-days-spent-together/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/charanpagadala07/leetcode-practice/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/charanpagadala07/leetcode-practice/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [4106-find-mismatched-segments-between-two-strings](https://github.com/charanpagadala07/leetcode-practice/tree/main/4106-find-mismatched-segments-between-two-strings/) | Medium |
 ## Counting
@@ -134,12 +135,14 @@
 | ------- | ------- |
 | [0042-trapping-rain-water](https://github.com/charanpagadala07/leetcode-practice/tree/main/0042-trapping-rain-water/) | Hard |
 | [0844-backspace-string-compare](https://github.com/charanpagadala07/leetcode-practice/tree/main/0844-backspace-string-compare/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/charanpagadala07/leetcode-practice/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0832-flipping-an-image](https://github.com/charanpagadala07/leetcode-practice/tree/main/0832-flipping-an-image/) | Easy |
 | [0844-backspace-string-compare](https://github.com/charanpagadala07/leetcode-practice/tree/main/0844-backspace-string-compare/) | Easy |
 | [2022-convert-1d-array-into-2d-array](https://github.com/charanpagadala07/leetcode-practice/tree/main/2022-convert-1d-array-into-2d-array/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/charanpagadala07/leetcode-practice/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
