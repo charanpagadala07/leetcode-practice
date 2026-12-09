@@ -31,6 +31,7 @@
 | [2567-minimum-score-by-changing-two-elements](https://github.com/charanpagadala07/leetcode-practice/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/charanpagadala07/leetcode-practice/tree/main/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
 | [3364-minimum-positive-sum-subarray](https://github.com/charanpagadala07/leetcode-practice/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
+| [3411-maximum-subarray-with-equal-products](https://github.com/charanpagadala07/leetcode-practice/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/charanpagadala07/leetcode-practice/tree/main/3619-count-islands-with-total-value-divisible-by-k/) | Medium |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/charanpagadala07/leetcode-practice/tree/main/3633-earliest-finish-time-for-land-and-water-rides-i/) | Easy |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/charanpagadala07/leetcode-practice/tree/main/3644-maximum-k-to-sort-a-permutation/) | Medium |
@@ -168,6 +169,7 @@
 | [1201-ugly-number-iii](https://github.com/charanpagadala07/leetcode-practice/tree/main/1201-ugly-number-iii/) | Medium |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/charanpagadala07/leetcode-practice/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [2409-count-days-spent-together](https://github.com/charanpagadala07/leetcode-practice/tree/main/2409-count-days-spent-together/) | Easy |
+| [3411-maximum-subarray-with-equal-products](https://github.com/charanpagadala07/leetcode-practice/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -188,6 +190,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/charanpagadala07/leetcode-practice/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0643-maximum-average-subarray-i](https://github.com/charanpagadala07/leetcode-practice/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [3364-minimum-positive-sum-subarray](https://github.com/charanpagadala07/leetcode-practice/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
+| [3411-maximum-subarray-with-equal-products](https://github.com/charanpagadala07/leetcode-practice/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -313,6 +316,7 @@
 | ------- | ------- |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/charanpagadala07/leetcode-practice/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [2014-longest-subsequence-repeated-k-times](https://github.com/charanpagadala07/leetcode-practice/tree/main/2014-longest-subsequence-repeated-k-times/) | Hard |
+| [3411-maximum-subarray-with-equal-products](https://github.com/charanpagadala07/leetcode-practice/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 ## Bubble Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -356,6 +360,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1201-ugly-number-iii](https://github.com/charanpagadala07/leetcode-practice/tree/main/1201-ugly-number-iii/) | Medium |
+| [3411-maximum-subarray-with-equal-products](https://github.com/charanpagadala07/leetcode-practice/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 ## Least Common Multiple
 | Problem Name | Difficulty |
 | ------- | ------- |
