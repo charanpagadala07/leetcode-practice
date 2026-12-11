@@ -17,6 +17,7 @@
 | [0136-single-number](https://github.com/charanpagadala07/leetcode-practice/tree/main/0136-single-number/) | Easy |
 | [0189-rotate-array](https://github.com/charanpagadala07/leetcode-practice/tree/main/0189-rotate-array/) | Medium |
 | [0283-move-zeroes](https://github.com/charanpagadala07/leetcode-practice/tree/main/0283-move-zeroes/) | Easy |
+| [0303-range-sum-query-immutable](https://github.com/charanpagadala07/leetcode-practice/tree/main/0303-range-sum-query-immutable/) | Easy |
 | [0455-assign-cookies](https://github.com/charanpagadala07/leetcode-practice/tree/main/0455-assign-cookies/) | Easy |
 | [0643-maximum-average-subarray-i](https://github.com/charanpagadala07/leetcode-practice/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/charanpagadala07/leetcode-practice/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
@@ -332,6 +333,7 @@
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0303-range-sum-query-immutable](https://github.com/charanpagadala07/leetcode-practice/tree/main/0303-range-sum-query-immutable/) | Easy |
 | [2256-minimum-average-difference](https://github.com/charanpagadala07/leetcode-practice/tree/main/2256-minimum-average-difference/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/charanpagadala07/leetcode-practice/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 ## Memoization
@@ -405,4 +407,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/charanpagadala07/leetcode-practice/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+## Design
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0303-range-sum-query-immutable](https://github.com/charanpagadala07/leetcode-practice/tree/main/0303-range-sum-query-immutable/) | Easy |
 <!---LeetCode Topics End-->
