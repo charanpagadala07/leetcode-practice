@@ -365,6 +365,7 @@
 | [0619-biggest-single-number](https://github.com/charanpagadala07/leetcode-practice/tree/main/0619-biggest-single-number/) | Easy |
 | [0620-not-boring-movies](https://github.com/charanpagadala07/leetcode-practice/tree/main/0620-not-boring-movies/) | Easy |
 | [0627-swap-sex-of-employees](https://github.com/charanpagadala07/leetcode-practice/tree/main/0627-swap-sex-of-employees/) | Easy |
+| [1757-recyclable-and-low-fat-products](https://github.com/charanpagadala07/leetcode-practice/tree/main/1757-recyclable-and-low-fat-products/) | Easy |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/charanpagadala07/leetcode-practice/tree/main/2356-number-of-unique-subjects-taught-by-each-teacher/) | Easy |
 ## Number Theory
 | Problem Name | Difficulty |
