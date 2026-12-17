@@ -19,6 +19,7 @@
 | [0283-move-zeroes](https://github.com/charanpagadala07/leetcode-practice/tree/main/0283-move-zeroes/) | Easy |
 | [0303-range-sum-query-immutable](https://github.com/charanpagadala07/leetcode-practice/tree/main/0303-range-sum-query-immutable/) | Easy |
 | [0455-assign-cookies](https://github.com/charanpagadala07/leetcode-practice/tree/main/0455-assign-cookies/) | Easy |
+| [0500-keyboard-row](https://github.com/charanpagadala07/leetcode-practice/tree/main/0500-keyboard-row/) | Easy |
 | [0643-maximum-average-subarray-i](https://github.com/charanpagadala07/leetcode-practice/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/charanpagadala07/leetcode-practice/tree/main/0744-find-smallest-letter-greater-than-target/) | Easy |
 | [0832-flipping-an-image](https://github.com/charanpagadala07/leetcode-practice/tree/main/0832-flipping-an-image/) | Easy |
@@ -58,6 +59,7 @@
 | [0160-intersection-of-two-linked-lists](https://github.com/charanpagadala07/leetcode-practice/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0202-happy-number](https://github.com/charanpagadala07/leetcode-practice/tree/main/0202-happy-number/) | Easy |
 | [0383-ransom-note](https://github.com/charanpagadala07/leetcode-practice/tree/main/0383-ransom-note/) | Easy |
+| [0500-keyboard-row](https://github.com/charanpagadala07/leetcode-practice/tree/main/0500-keyboard-row/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/charanpagadala07/leetcode-practice/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [2014-longest-subsequence-repeated-k-times](https://github.com/charanpagadala07/leetcode-practice/tree/main/2014-longest-subsequence-repeated-k-times/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/charanpagadala07/leetcode-practice/tree/main/2295-replace-elements-in-an-array/) | Medium |
@@ -72,6 +74,7 @@
 | [0257-binary-tree-paths](https://github.com/charanpagadala07/leetcode-practice/tree/main/0257-binary-tree-paths/) | Easy |
 | [0383-ransom-note](https://github.com/charanpagadala07/leetcode-practice/tree/main/0383-ransom-note/) | Easy |
 | [0392-is-subsequence](https://github.com/charanpagadala07/leetcode-practice/tree/main/0392-is-subsequence/) | Easy |
+| [0500-keyboard-row](https://github.com/charanpagadala07/leetcode-practice/tree/main/0500-keyboard-row/) | Easy |
 | [0680-valid-palindrome-ii](https://github.com/charanpagadala07/leetcode-practice/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [0844-backspace-string-compare](https://github.com/charanpagadala07/leetcode-practice/tree/main/0844-backspace-string-compare/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/charanpagadala07/leetcode-practice/tree/main/1202-smallest-string-with-swaps/) | Medium |
