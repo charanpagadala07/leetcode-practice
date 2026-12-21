@@ -10,6 +10,7 @@
 | [0049-group-anagrams](https://github.com/charanpagadala07/leetcode-practice/tree/main/0049-group-anagrams/) | Medium |
 | [0055-jump-game](https://github.com/charanpagadala07/leetcode-practice/tree/main/0055-jump-game/) | Medium |
 | [0075-sort-colors](https://github.com/charanpagadala07/leetcode-practice/tree/main/0075-sort-colors/) | Medium |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/charanpagadala07/leetcode-practice/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0118-pascals-triangle](https://github.com/charanpagadala07/leetcode-practice/tree/main/0118-pascals-triangle/) | Easy |
 | [0119-pascals-triangle-ii](https://github.com/charanpagadala07/leetcode-practice/tree/main/0119-pascals-triangle-ii/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/charanpagadala07/leetcode-practice/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
@@ -285,6 +286,7 @@
 | ------- | ------- |
 | [0100-same-tree](https://github.com/charanpagadala07/leetcode-practice/tree/main/0100-same-tree/) | Easy |
 | [0104-maximum-depth-of-binary-tree](https://github.com/charanpagadala07/leetcode-practice/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/charanpagadala07/leetcode-practice/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0111-minimum-depth-of-binary-tree](https://github.com/charanpagadala07/leetcode-practice/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/charanpagadala07/leetcode-practice/tree/main/0112-path-sum/) | Easy |
 | [0226-invert-binary-tree](https://github.com/charanpagadala07/leetcode-practice/tree/main/0226-invert-binary-tree/) | Easy |
@@ -297,6 +299,7 @@
 | ------- | ------- |
 | [0100-same-tree](https://github.com/charanpagadala07/leetcode-practice/tree/main/0100-same-tree/) | Easy |
 | [0104-maximum-depth-of-binary-tree](https://github.com/charanpagadala07/leetcode-practice/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/charanpagadala07/leetcode-practice/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 | [0111-minimum-depth-of-binary-tree](https://github.com/charanpagadala07/leetcode-practice/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/charanpagadala07/leetcode-practice/tree/main/0112-path-sum/) | Easy |
 | [0226-invert-binary-tree](https://github.com/charanpagadala07/leetcode-practice/tree/main/0226-invert-binary-tree/) | Easy |
@@ -430,4 +433,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0303-range-sum-query-immutable](https://github.com/charanpagadala07/leetcode-practice/tree/main/0303-range-sum-query-immutable/) | Easy |
+## Divide and Conquer
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/charanpagadala07/leetcode-practice/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
+## Binary Search Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/charanpagadala07/leetcode-practice/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
 <!---LeetCode Topics End-->
