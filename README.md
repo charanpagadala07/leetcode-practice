@@ -66,6 +66,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/charanpagadala07/leetcode-practice/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [2014-longest-subsequence-repeated-k-times](https://github.com/charanpagadala07/leetcode-practice/tree/main/2014-longest-subsequence-repeated-k-times/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/charanpagadala07/leetcode-practice/tree/main/2295-replace-elements-in-an-array/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/charanpagadala07/leetcode-practice/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [4107-count-valid-suffix-sorts-i](https://github.com/charanpagadala07/leetcode-practice/tree/main/4107-count-valid-suffix-sorts-i/) | Medium |
 ## String
 | Problem Name | Difficulty |
@@ -88,6 +89,7 @@
 | [2014-longest-subsequence-repeated-k-times](https://github.com/charanpagadala07/leetcode-practice/tree/main/2014-longest-subsequence-repeated-k-times/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/charanpagadala07/leetcode-practice/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2409-count-days-spent-together](https://github.com/charanpagadala07/leetcode-practice/tree/main/2409-count-days-spent-together/) | Easy |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/charanpagadala07/leetcode-practice/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/charanpagadala07/leetcode-practice/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/charanpagadala07/leetcode-practice/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [4106-find-mismatched-segments-between-two-strings](https://github.com/charanpagadala07/leetcode-practice/tree/main/4106-find-mismatched-segments-between-two-strings/) | Medium |
@@ -96,6 +98,7 @@
 | ------- | ------- |
 | [0383-ransom-note](https://github.com/charanpagadala07/leetcode-practice/tree/main/0383-ransom-note/) | Easy |
 | [2014-longest-subsequence-repeated-k-times](https://github.com/charanpagadala07/leetcode-practice/tree/main/2014-longest-subsequence-repeated-k-times/) | Hard |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/charanpagadala07/leetcode-practice/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [4107-count-valid-suffix-sorts-i](https://github.com/charanpagadala07/leetcode-practice/tree/main/4107-count-valid-suffix-sorts-i/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -122,6 +125,7 @@
 | [0977-squares-of-a-sorted-array](https://github.com/charanpagadala07/leetcode-practice/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/charanpagadala07/leetcode-practice/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/charanpagadala07/leetcode-practice/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/charanpagadala07/leetcode-practice/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/charanpagadala07/leetcode-practice/tree/main/3633-earliest-finish-time-for-land-and-water-rides-i/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/charanpagadala07/leetcode-practice/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Two Pointers
@@ -174,6 +178,7 @@
 | [0680-valid-palindrome-ii](https://github.com/charanpagadala07/leetcode-practice/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/charanpagadala07/leetcode-practice/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/charanpagadala07/leetcode-practice/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/charanpagadala07/leetcode-practice/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/charanpagadala07/leetcode-practice/tree/main/3633-earliest-finish-time-for-land-and-water-rides-i/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/charanpagadala07/leetcode-practice/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Math
