@@ -65,6 +65,7 @@
 | [0500-keyboard-row](https://github.com/charanpagadala07/leetcode-practice/tree/main/0500-keyboard-row/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/charanpagadala07/leetcode-practice/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [2014-longest-subsequence-repeated-k-times](https://github.com/charanpagadala07/leetcode-practice/tree/main/2014-longest-subsequence-repeated-k-times/) | Hard |
+| [2262-total-appeal-of-a-string](https://github.com/charanpagadala07/leetcode-practice/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/charanpagadala07/leetcode-practice/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/charanpagadala07/leetcode-practice/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [4107-count-valid-suffix-sorts-i](https://github.com/charanpagadala07/leetcode-practice/tree/main/4107-count-valid-suffix-sorts-i/) | Medium |
@@ -88,6 +89,7 @@
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/charanpagadala07/leetcode-practice/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2014-longest-subsequence-repeated-k-times](https://github.com/charanpagadala07/leetcode-practice/tree/main/2014-longest-subsequence-repeated-k-times/) | Hard |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/charanpagadala07/leetcode-practice/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [2262-total-appeal-of-a-string](https://github.com/charanpagadala07/leetcode-practice/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2409-count-days-spent-together](https://github.com/charanpagadala07/leetcode-practice/tree/main/2409-count-days-spent-together/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/charanpagadala07/leetcode-practice/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/charanpagadala07/leetcode-practice/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
@@ -115,6 +117,7 @@
 | [0509-fibonacci-number](https://github.com/charanpagadala07/leetcode-practice/tree/main/0509-fibonacci-number/) | Easy |
 | [1668-maximum-repeating-substring](https://github.com/charanpagadala07/leetcode-practice/tree/main/1668-maximum-repeating-substring/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/charanpagadala07/leetcode-practice/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [2262-total-appeal-of-a-string](https://github.com/charanpagadala07/leetcode-practice/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/charanpagadala07/leetcode-practice/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
