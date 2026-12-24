@@ -190,6 +190,7 @@
 | [0002-add-two-numbers](https://github.com/charanpagadala07/leetcode-practice/tree/main/0002-add-two-numbers/) | Medium |
 | [0189-rotate-array](https://github.com/charanpagadala07/leetcode-practice/tree/main/0189-rotate-array/) | Medium |
 | [0202-happy-number](https://github.com/charanpagadala07/leetcode-practice/tree/main/0202-happy-number/) | Easy |
+| [0319-bulb-switcher](https://github.com/charanpagadala07/leetcode-practice/tree/main/0319-bulb-switcher/) | Medium |
 | [0509-fibonacci-number](https://github.com/charanpagadala07/leetcode-practice/tree/main/0509-fibonacci-number/) | Easy |
 | [1201-ugly-number-iii](https://github.com/charanpagadala07/leetcode-practice/tree/main/1201-ugly-number-iii/) | Medium |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/charanpagadala07/leetcode-practice/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
@@ -449,4 +450,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/charanpagadala07/leetcode-practice/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/charanpagadala07/leetcode-practice/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
