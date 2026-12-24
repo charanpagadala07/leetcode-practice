@@ -115,6 +115,7 @@
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/charanpagadala07/leetcode-practice/tree/main/0122-best-time-to-buy-and-sell-stock-ii/) | Medium |
 | [0392-is-subsequence](https://github.com/charanpagadala07/leetcode-practice/tree/main/0392-is-subsequence/) | Easy |
 | [0509-fibonacci-number](https://github.com/charanpagadala07/leetcode-practice/tree/main/0509-fibonacci-number/) | Easy |
+| [1025-divisor-game](https://github.com/charanpagadala07/leetcode-practice/tree/main/1025-divisor-game/) | Easy |
 | [1668-maximum-repeating-substring](https://github.com/charanpagadala07/leetcode-practice/tree/main/1668-maximum-repeating-substring/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/charanpagadala07/leetcode-practice/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2262-total-appeal-of-a-string](https://github.com/charanpagadala07/leetcode-practice/tree/main/2262-total-appeal-of-a-string/) | Hard |
@@ -193,6 +194,7 @@
 | [0292-nim-game](https://github.com/charanpagadala07/leetcode-practice/tree/main/0292-nim-game/) | Easy |
 | [0319-bulb-switcher](https://github.com/charanpagadala07/leetcode-practice/tree/main/0319-bulb-switcher/) | Medium |
 | [0509-fibonacci-number](https://github.com/charanpagadala07/leetcode-practice/tree/main/0509-fibonacci-number/) | Easy |
+| [1025-divisor-game](https://github.com/charanpagadala07/leetcode-practice/tree/main/1025-divisor-game/) | Easy |
 | [1201-ugly-number-iii](https://github.com/charanpagadala07/leetcode-practice/tree/main/1201-ugly-number-iii/) | Medium |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/charanpagadala07/leetcode-practice/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [2409-count-days-spent-together](https://github.com/charanpagadala07/leetcode-practice/tree/main/2409-count-days-spent-together/) | Easy |
@@ -456,6 +458,7 @@
 | ------- | ------- |
 | [0292-nim-game](https://github.com/charanpagadala07/leetcode-practice/tree/main/0292-nim-game/) | Easy |
 | [0319-bulb-switcher](https://github.com/charanpagadala07/leetcode-practice/tree/main/0319-bulb-switcher/) | Medium |
+| [1025-divisor-game](https://github.com/charanpagadala07/leetcode-practice/tree/main/1025-divisor-game/) | Easy |
 ## Minimax
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -464,6 +467,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0292-nim-game](https://github.com/charanpagadala07/leetcode-practice/tree/main/0292-nim-game/) | Easy |
+| [1025-divisor-game](https://github.com/charanpagadala07/leetcode-practice/tree/main/1025-divisor-game/) | Easy |
 ## Nim Game
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -472,4 +476,5 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0292-nim-game](https://github.com/charanpagadala07/leetcode-practice/tree/main/0292-nim-game/) | Easy |
+| [1025-divisor-game](https://github.com/charanpagadala07/leetcode-practice/tree/main/1025-divisor-game/) | Easy |
 <!---LeetCode Topics End-->
