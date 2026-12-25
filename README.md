@@ -64,6 +64,7 @@
 | [0160-intersection-of-two-linked-lists](https://github.com/charanpagadala07/leetcode-practice/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0202-happy-number](https://github.com/charanpagadala07/leetcode-practice/tree/main/0202-happy-number/) | Easy |
 | [0383-ransom-note](https://github.com/charanpagadala07/leetcode-practice/tree/main/0383-ransom-note/) | Easy |
+| [0387-first-unique-character-in-a-string](https://github.com/charanpagadala07/leetcode-practice/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0500-keyboard-row](https://github.com/charanpagadala07/leetcode-practice/tree/main/0500-keyboard-row/) | Easy |
 | [1202-smallest-string-with-swaps](https://github.com/charanpagadala07/leetcode-practice/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [2014-longest-subsequence-repeated-k-times](https://github.com/charanpagadala07/leetcode-practice/tree/main/2014-longest-subsequence-repeated-k-times/) | Hard |
@@ -82,6 +83,7 @@
 | [0049-group-anagrams](https://github.com/charanpagadala07/leetcode-practice/tree/main/0049-group-anagrams/) | Medium |
 | [0257-binary-tree-paths](https://github.com/charanpagadala07/leetcode-practice/tree/main/0257-binary-tree-paths/) | Easy |
 | [0383-ransom-note](https://github.com/charanpagadala07/leetcode-practice/tree/main/0383-ransom-note/) | Easy |
+| [0387-first-unique-character-in-a-string](https://github.com/charanpagadala07/leetcode-practice/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [0392-is-subsequence](https://github.com/charanpagadala07/leetcode-practice/tree/main/0392-is-subsequence/) | Easy |
 | [0500-keyboard-row](https://github.com/charanpagadala07/leetcode-practice/tree/main/0500-keyboard-row/) | Easy |
 | [0680-valid-palindrome-ii](https://github.com/charanpagadala07/leetcode-practice/tree/main/0680-valid-palindrome-ii/) | Easy |
@@ -103,6 +105,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0383-ransom-note](https://github.com/charanpagadala07/leetcode-practice/tree/main/0383-ransom-note/) | Easy |
+| [0387-first-unique-character-in-a-string](https://github.com/charanpagadala07/leetcode-practice/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 | [2014-longest-subsequence-repeated-k-times](https://github.com/charanpagadala07/leetcode-practice/tree/main/2014-longest-subsequence-repeated-k-times/) | Hard |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/charanpagadala07/leetcode-practice/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [4107-count-valid-suffix-sorts-i](https://github.com/charanpagadala07/leetcode-practice/tree/main/4107-count-valid-suffix-sorts-i/) | Medium |
@@ -483,4 +486,8 @@
 | ------- | ------- |
 | [0292-nim-game](https://github.com/charanpagadala07/leetcode-practice/tree/main/0292-nim-game/) | Easy |
 | [1025-divisor-game](https://github.com/charanpagadala07/leetcode-practice/tree/main/1025-divisor-game/) | Easy |
+## Queue
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/charanpagadala07/leetcode-practice/tree/main/0387-first-unique-character-in-a-string/) | Easy |
 <!---LeetCode Topics End-->
