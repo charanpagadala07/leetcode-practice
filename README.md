@@ -57,6 +57,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/charanpagadala07/leetcode-practice/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0012-integer-to-roman](https://github.com/charanpagadala07/leetcode-practice/tree/main/0012-integer-to-roman/) | Medium |
 | [0049-group-anagrams](https://github.com/charanpagadala07/leetcode-practice/tree/main/0049-group-anagrams/) | Medium |
 | [0141-linked-list-cycle](https://github.com/charanpagadala07/leetcode-practice/tree/main/0141-linked-list-cycle/) | Easy |
 | [0160-intersection-of-two-linked-lists](https://github.com/charanpagadala07/leetcode-practice/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
@@ -74,6 +75,7 @@
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/charanpagadala07/leetcode-practice/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0005-longest-palindromic-substring](https://github.com/charanpagadala07/leetcode-practice/tree/main/0005-longest-palindromic-substring/) | Medium |
+| [0012-integer-to-roman](https://github.com/charanpagadala07/leetcode-practice/tree/main/0012-integer-to-roman/) | Medium |
 | [0022-generate-parentheses](https://github.com/charanpagadala07/leetcode-practice/tree/main/0022-generate-parentheses/) | Medium |
 | [0049-group-anagrams](https://github.com/charanpagadala07/leetcode-practice/tree/main/0049-group-anagrams/) | Medium |
 | [0257-binary-tree-paths](https://github.com/charanpagadala07/leetcode-practice/tree/main/0257-binary-tree-paths/) | Easy |
@@ -189,6 +191,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/charanpagadala07/leetcode-practice/tree/main/0002-add-two-numbers/) | Medium |
+| [0012-integer-to-roman](https://github.com/charanpagadala07/leetcode-practice/tree/main/0012-integer-to-roman/) | Medium |
 | [0189-rotate-array](https://github.com/charanpagadala07/leetcode-practice/tree/main/0189-rotate-array/) | Medium |
 | [0202-happy-number](https://github.com/charanpagadala07/leetcode-practice/tree/main/0202-happy-number/) | Easy |
 | [0292-nim-game](https://github.com/charanpagadala07/leetcode-practice/tree/main/0292-nim-game/) | Easy |
