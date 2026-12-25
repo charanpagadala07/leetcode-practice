@@ -49,6 +49,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0136-single-number](https://github.com/charanpagadala07/leetcode-practice/tree/main/0136-single-number/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/charanpagadala07/leetcode-practice/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [0832-flipping-an-image](https://github.com/charanpagadala07/leetcode-practice/tree/main/0832-flipping-an-image/) | Easy |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/charanpagadala07/leetcode-practice/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/charanpagadala07/leetcode-practice/tree/main/3644-maximum-k-to-sort-a-permutation/) | Medium |
@@ -202,6 +203,7 @@
 | [0292-nim-game](https://github.com/charanpagadala07/leetcode-practice/tree/main/0292-nim-game/) | Easy |
 | [0319-bulb-switcher](https://github.com/charanpagadala07/leetcode-practice/tree/main/0319-bulb-switcher/) | Medium |
 | [0509-fibonacci-number](https://github.com/charanpagadala07/leetcode-practice/tree/main/0509-fibonacci-number/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/charanpagadala07/leetcode-practice/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1025-divisor-game](https://github.com/charanpagadala07/leetcode-practice/tree/main/1025-divisor-game/) | Easy |
 | [1201-ugly-number-iii](https://github.com/charanpagadala07/leetcode-practice/tree/main/1201-ugly-number-iii/) | Medium |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/charanpagadala07/leetcode-practice/tree/main/1863-sum-of-all-subset-xor-totals/) | Easy |
@@ -268,6 +270,7 @@
 | [0572-subtree-of-another-tree](https://github.com/charanpagadala07/leetcode-practice/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [0617-merge-two-binary-trees](https://github.com/charanpagadala07/leetcode-practice/tree/main/0617-merge-two-binary-trees/) | Easy |
 | [0637-average-of-levels-in-binary-tree](https://github.com/charanpagadala07/leetcode-practice/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/charanpagadala07/leetcode-practice/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/charanpagadala07/leetcode-practice/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/charanpagadala07/leetcode-practice/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/charanpagadala07/leetcode-practice/tree/main/1254-number-of-closed-islands/) | Medium |
@@ -283,6 +286,7 @@
 | [0226-invert-binary-tree](https://github.com/charanpagadala07/leetcode-practice/tree/main/0226-invert-binary-tree/) | Easy |
 | [0617-merge-two-binary-trees](https://github.com/charanpagadala07/leetcode-practice/tree/main/0617-merge-two-binary-trees/) | Easy |
 | [0637-average-of-levels-in-binary-tree](https://github.com/charanpagadala07/leetcode-practice/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
+| [0672-bulb-switcher-ii](https://github.com/charanpagadala07/leetcode-practice/tree/main/0672-bulb-switcher-ii/) | Medium |
 | [1202-smallest-string-with-swaps](https://github.com/charanpagadala07/leetcode-practice/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/charanpagadala07/leetcode-practice/tree/main/1203-sort-items-by-groups-respecting-dependencies/) | Hard |
 | [1254-number-of-closed-islands](https://github.com/charanpagadala07/leetcode-practice/tree/main/1254-number-of-closed-islands/) | Medium |
