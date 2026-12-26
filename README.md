@@ -42,6 +42,7 @@
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/charanpagadala07/leetcode-practice/tree/main/3633-earliest-finish-time-for-land-and-water-rides-i/) | Easy |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/charanpagadala07/leetcode-practice/tree/main/3644-maximum-k-to-sort-a-permutation/) | Medium |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/charanpagadala07/leetcode-practice/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/charanpagadala07/leetcode-practice/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/charanpagadala07/leetcode-practice/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/charanpagadala07/leetcode-practice/tree/main/3942-minimum-operations-to-sort-a-permutation/) | Medium |
 | [4107-count-valid-suffix-sorts-i](https://github.com/charanpagadala07/leetcode-practice/tree/main/4107-count-valid-suffix-sorts-i/) | Medium |
@@ -72,6 +73,7 @@
 | [2262-total-appeal-of-a-string](https://github.com/charanpagadala07/leetcode-practice/tree/main/2262-total-appeal-of-a-string/) | Hard |
 | [2295-replace-elements-in-an-array](https://github.com/charanpagadala07/leetcode-practice/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/charanpagadala07/leetcode-practice/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3842-toggle-light-bulbs](https://github.com/charanpagadala07/leetcode-practice/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [4107-count-valid-suffix-sorts-i](https://github.com/charanpagadala07/leetcode-practice/tree/main/4107-count-valid-suffix-sorts-i/) | Medium |
 ## String
 | Problem Name | Difficulty |
@@ -140,6 +142,7 @@
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/charanpagadala07/leetcode-practice/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/charanpagadala07/leetcode-practice/tree/main/3633-earliest-finish-time-for-land-and-water-rides-i/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/charanpagadala07/leetcode-practice/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/charanpagadala07/leetcode-practice/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -180,6 +183,7 @@
 | [2022-convert-1d-array-into-2d-array](https://github.com/charanpagadala07/leetcode-practice/tree/main/2022-convert-1d-array-into-2d-array/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/charanpagadala07/leetcode-practice/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/charanpagadala07/leetcode-practice/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
+| [3842-toggle-light-bulbs](https://github.com/charanpagadala07/leetcode-practice/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
