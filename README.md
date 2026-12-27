@@ -103,6 +103,7 @@
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/charanpagadala07/leetcode-practice/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/charanpagadala07/leetcode-practice/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3884-first-matching-character-from-both-ends](https://github.com/charanpagadala07/leetcode-practice/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3894-traffic-signal-color](https://github.com/charanpagadala07/leetcode-practice/tree/main/3894-traffic-signal-color/) | Easy |
 | [4106-find-mismatched-segments-between-two-strings](https://github.com/charanpagadala07/leetcode-practice/tree/main/4106-find-mismatched-segments-between-two-strings/) | Medium |
 ## Counting
 | Problem Name | Difficulty |
@@ -184,6 +185,7 @@
 | [2295-replace-elements-in-an-array](https://github.com/charanpagadala07/leetcode-practice/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/charanpagadala07/leetcode-practice/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/charanpagadala07/leetcode-practice/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/charanpagadala07/leetcode-practice/tree/main/3894-traffic-signal-color/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -214,6 +216,7 @@
 | [2409-count-days-spent-together](https://github.com/charanpagadala07/leetcode-practice/tree/main/2409-count-days-spent-together/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/charanpagadala07/leetcode-practice/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/charanpagadala07/leetcode-practice/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+| [3894-traffic-signal-color](https://github.com/charanpagadala07/leetcode-practice/tree/main/3894-traffic-signal-color/) | Easy |
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
