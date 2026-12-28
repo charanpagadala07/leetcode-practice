@@ -47,6 +47,7 @@
 | [3842-toggle-light-bulbs](https://github.com/charanpagadala07/leetcode-practice/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/charanpagadala07/leetcode-practice/tree/main/3882-minimum-xor-path-in-a-grid/) | Medium |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/charanpagadala07/leetcode-practice/tree/main/3942-minimum-operations-to-sort-a-permutation/) | Medium |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/charanpagadala07/leetcode-practice/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 | [4107-count-valid-suffix-sorts-i](https://github.com/charanpagadala07/leetcode-practice/tree/main/4107-count-valid-suffix-sorts-i/) | Medium |
 ## Bit Manipulation
 | Problem Name | Difficulty |
@@ -390,6 +391,7 @@
 | [0303-range-sum-query-immutable](https://github.com/charanpagadala07/leetcode-practice/tree/main/0303-range-sum-query-immutable/) | Easy |
 | [2256-minimum-average-difference](https://github.com/charanpagadala07/leetcode-practice/tree/main/2256-minimum-average-difference/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/charanpagadala07/leetcode-practice/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/charanpagadala07/leetcode-practice/tree/main/3964-minimum-lights-to-illuminate-a-road/) | Medium |
 ## Memoization
 | Problem Name | Difficulty |
 | ------- | ------- |
