@@ -7,6 +7,7 @@
 | [0011-container-with-most-water](https://github.com/charanpagadala07/leetcode-practice/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/charanpagadala07/leetcode-practice/tree/main/0015-3sum/) | Medium |
 | [0016-3sum-closest](https://github.com/charanpagadala07/leetcode-practice/tree/main/0016-3sum-closest/) | Medium |
+| [0018-4sum](https://github.com/charanpagadala07/leetcode-practice/tree/main/0018-4sum/) | Medium |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/charanpagadala07/leetcode-practice/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0039-combination-sum](https://github.com/charanpagadala07/leetcode-practice/tree/main/0039-combination-sum/) | Medium |
 | [0042-trapping-rain-water](https://github.com/charanpagadala07/leetcode-practice/tree/main/0042-trapping-rain-water/) | Hard |
@@ -146,6 +147,7 @@
 | ------- | ------- |
 | [0015-3sum](https://github.com/charanpagadala07/leetcode-practice/tree/main/0015-3sum/) | Medium |
 | [0016-3sum-closest](https://github.com/charanpagadala07/leetcode-practice/tree/main/0016-3sum-closest/) | Medium |
+| [0018-4sum](https://github.com/charanpagadala07/leetcode-practice/tree/main/0018-4sum/) | Medium |
 | [0049-group-anagrams](https://github.com/charanpagadala07/leetcode-practice/tree/main/0049-group-anagrams/) | Medium |
 | [0075-sort-colors](https://github.com/charanpagadala07/leetcode-practice/tree/main/0075-sort-colors/) | Medium |
 | [0455-assign-cookies](https://github.com/charanpagadala07/leetcode-practice/tree/main/0455-assign-cookies/) | Easy |
@@ -163,6 +165,7 @@
 | [0011-container-with-most-water](https://github.com/charanpagadala07/leetcode-practice/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/charanpagadala07/leetcode-practice/tree/main/0015-3sum/) | Medium |
 | [0016-3sum-closest](https://github.com/charanpagadala07/leetcode-practice/tree/main/0016-3sum-closest/) | Medium |
+| [0018-4sum](https://github.com/charanpagadala07/leetcode-practice/tree/main/0018-4sum/) | Medium |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/charanpagadala07/leetcode-practice/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
 | [0042-trapping-rain-water](https://github.com/charanpagadala07/leetcode-practice/tree/main/0042-trapping-rain-water/) | Hard |
 | [0075-sort-colors](https://github.com/charanpagadala07/leetcode-practice/tree/main/0075-sort-colors/) | Medium |
